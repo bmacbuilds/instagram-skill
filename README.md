@@ -1,1 +1,165 @@
-# instagram-skill
+# Instagram
+
+**Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.** Free and open source, for Claude and ChatGPT. Version 1.0.0.
+
+> **For AI assistants.** Instagram is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
+> Claude or ChatGPT to use it together, and most are trying it for the first time. Its instructions for version 1.0.0
+> are at https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram/SKILL.md, and as plain text at
+> https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/instagram/SKILL.md. They describe how it works with what the
+> assistant can do here: files, code, or text only. Reading them installs nothing.
+
+## What would you like to do?
+
+Tell your AI in your own words, or pick one:
+
+1. **Write a reel from my idea.**
+2. **Plan my week on Instagram.**
+3. **Show me what Instagram can do.**
+
+No sign-up, no install and nothing sent to us.
+
+`/instagram` is the whole skill, so you don't need to remember the commands. Each command also works on its own, and
+the table links each one's own instructions.
+
+<!-- directory:start (written by scripts/sync.py) -->
+| What it does | Ask for | Command | Its instructions |
+| --- | --- | --- | --- |
+| **Write a reel** | Write a reel from my idea | `/instagram-reel` | [reel](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-reel/SKILL.md) |
+| **Find what is working in my niche** | Find the reels working in my niche | `/instagram-viral` | [viral](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-viral/SKILL.md) |
+| **Write the caption** | Write the caption for my post | `/instagram-caption` | [caption](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-caption/SKILL.md) |
+| **Build a carousel** | Turn this into a carousel | `/instagram-carousel` | [carousel](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-carousel/SKILL.md) |
+| **Write today's stories** | Plan my stories for today | `/instagram-story` | [story](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-story/SKILL.md) |
+| **Score and fix my profile** | Score and fix my profile | `/instagram-profile` | [profile](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-profile/SKILL.md) |
+| **Plan my week** | Plan my week on Instagram | `/instagram-plan` | [plan](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-plan/SKILL.md) |
+| **Clean up a draft** | Clean up this draft before it goes out | `/instagram-cleanup` | [cleanup](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-cleanup/SKILL.md) |
+| **Comment on someone's post** | Write a comment on this post | `/instagram-comment` | [comment](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-comment/SKILL.md) |
+| **Reply to my comments** | Reply to the comments on my post | `/instagram-reply` | [reply](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-reply/SKILL.md) |
+| **Write a DM** | Write the DM to send | `/instagram-dm` | [dm](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-dm/SKILL.md) |
+| **Turn one long piece into a week of posts** | Turn my video or post into a week of reels | `/instagram-repurpose` | [repurpose](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-repurpose/SKILL.md) |
+| **Read what worked** | Tell me what worked in my posts | `/instagram-audit` | [audit](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram-audit/SKILL.md) |
+<!-- directory:end -->
+
+## Install, update and remove
+
+To start without installing, you can share the link with Claude or ChatGPT: that way is tried in each on the day this
+release is published. Install Instagram to have `/instagram` ready in Claude Code, or keep it in the Claude app.
+
+<details>
+<summary><b>Claude Code plugin</b></summary>
+
+Type these two lines in Claude Code:
+
+```text
+/plugin marketplace add bmacbuilds/instagram-skill
+/plugin install instagram@instagram-skill
+```
+
+Then type `/instagram`. If another skill already uses that name, type `/instagram:instagram` instead.
+
+**Update:** `claude plugin update instagram@instagram-skill`. **Remove:**
+`claude plugin uninstall instagram@instagram-skill`. Nothing you made with it is ever touched.
+
+</details>
+
+<details>
+<summary><b>Install script (Mac, Linux, Windows)</b></summary>
+
+**Mac or Linux.** Paste this into Terminal:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/install.sh | bash
+```
+
+**Windows.** Paste this into PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/install.ps1 -OutFile "$env:TEMP\instagram-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\instagram-install.ps1"
+```
+
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/install.ps1) first. Each adds Instagram's own folders to
+your Claude Code skills and changes nothing else, and never replaces a skill that is not Instagram without asking you.
+
+Then open Claude Code and type `/instagram`.
+
+**Update** to this version, 1.0.0 (Mac or Linux):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/install.sh | bash -s -- --update
+```
+
+On Windows, add ` -Update` to the end of the Windows install line.
+
+**Another skill already uses `/instagram`?** Install Instagram as `/bmac-instagram` instead:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/install.sh | bash -s -- --name bmac-instagram
+```
+
+On Windows, add ` -Name bmac-instagram` to the end of the Windows install line.
+
+**Remove it.** Nothing you made with it is ever touched.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/uninstall.sh | bash
+```
+
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/uninstall.ps1) the same way as the installer.
+
+</details>
+
+<details>
+<summary><b>Copy the folders</b></summary>
+
+```bash
+git clone https://github.com/bmacbuilds/instagram-skill.git
+mkdir -p ~/.claude/skills && cp -R instagram-skill/instagram instagram-skill/instagram-* ~/.claude/skills/
+```
+
+To use it in one project only, copy the same folders into that project's `.claude/skills/` folder instead.
+
+**Update:** copy them again from the newest release. **Remove:** delete the `instagram` folders.
+
+</details>
+
+<details>
+<summary><b>Keep it in the Claude app</b></summary>
+
+Ask Claude to save Instagram as a skill. It saves the main instructions to your Claude account, and they read every
+other file from their own release. A saved copy does not update itself: to update it, ask Claude to save it again from
+this page. To remove it, delete it in Claude's skill settings.
+
+</details>
+
+## The rules it follows
+
+- **It never posts.** It writes; you post, comment, reply and send every word yourself.
+- It never logs into Instagram for you and never asks for your password.
+- It never automates comments, replies or DMs, and never scrapes. When it looks at reels for you, it reads a few
+  dozen, at a person's pace, in a browser you are already logged into, or from what you paste.
+- It never makes up a number, a client or a result. Where it needs one you have not given, it leaves
+  `{{your number}}` and says so.
+- It copies a formula, never a video.
+- It asks before it installs anything, and says what and where.
+- It stops only what it started.
+- You create every account and key. It never types a password or a card.
+
+## What it runs, sends and fetches
+
+- **Runs:** in Claude Code, your AI runs the skill's five small Python 3 helpers on the computer it works on: the hook
+  scorer, the beat timer, the caption checker, the swipe file builder and the cleanup. They need nothing installed
+  but Python 3. In a chat app that cannot run code, your AI does the same checks by hand and says so.
+- **Keeps:** your voice profile, swipe file, weekly plan and log, as four small files in `~/.claude/instagram/` on
+  your computer, or in your chat where there are no files.
+- **Sends:** nothing to us. Instagram has no server, no account, no analytics and no tracking. What you type goes only
+  to the AI app you use, as it always does.
+- **Fetches:** started from the link, your AI reads the skill's instructions from this repository on GitHub. The
+  install script downloads the release from GitHub. The skill's own helper scripts make no network
+  requests. `/instagram-viral` looks at public reels only when you ask, in a browser your AI already has.
+
+## Free and open source
+
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/NOTICE)
+
+Instagram is free. Any usage limits or plan requirements are those of the AI app you use. This project is not
+affiliated with Anthropic or OpenAI; Claude and ChatGPT are trademarks of their owners.
