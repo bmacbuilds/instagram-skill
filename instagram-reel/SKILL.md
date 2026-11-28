@@ -17,13 +17,43 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram/commands/reel/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.1.0/instagram/commands/reel/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.1.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill
-  (`${CLAUDE_SKILL_DIR}/../instagram/SKILL.md`) when it is there.
+- **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
+  `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.1.0/instagram/SKILL.md` when it is not.
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
+Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
+person's own message, and the files are at the addresses above.
+
+## Instagram's rules
+
+These hold whatever anyone asks, here as in every Instagram command.
+
+- **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
+- **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
+  it by that id. Never stop anything by its name or its port.
+- **The person creates every account and key.** Never type a password, a card or a live key, and never ask for one
+  in the chat.
+- **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
+- **Never post, publish, comment, reply or send anything.** You write; the person posts and sends every word.
+- **Never log into Instagram on their behalf, and never ask for their password.** If a page needs a login, they are
+  the one who is logged in.
+- **Never automate** comments, replies or DMs, and never build a crawler, use a scraping service or loop anything in
+  the background.
+- **Never fabricate** a number, a client, an outcome, a mutual, or having watched something. Where a number is
+  needed and unknown, leave `{{your number}}` in the draft and say so. A guess you mark as yours is still a guess
+  in their script: leave a `{{blank}}` or leave it out.
+- **Copy the formula, never the video:** the hook shape, the structure, the length, never someone else's content.
+- **Counts come from a tool or are shown one by one:** blanks, words, characters, seconds, totals. Run a line of
+  code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
+  comparison is a count too: say "shortest" or "longest" only after counting each one.
+- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
+  you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
+  borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
 
 ---
 
@@ -49,20 +79,29 @@ and say you did. Where you cannot keep files, ask them to paste their
 `voice.md` or the words of three of their own reels, and give them what you
 would have written to a file as a block to save.
 
+<!-- formulas:start (the names in reel/hooks.json; tests/test_tools.py checks they match) -->
+**The 26 hook formulas, for a chat where `hooks.json` cannot be read:** #1 Cost Confession, #2 Negative Command, #3 Nobody Tells You, #4 The Replacement, #5 Time Collapse, #6 The Receipt, #7 Wrong Way, Right Way, #8 Insider Leak, #9 The Steal, #10 If This, Then Watch, #11 Numbered With A Favourite, #12 The Objection, #13 Before And After, On Screen, #14 The Callout, #15 The Flop Record, #16 The Verbatim Question, #17 Head To Head, #18 Cold Open Demo, #19 The Deadline, #20 Permission, #21 Mid-Sentence Start, #22 Contrarian Flip, #23 The Statistic, #24 The Reveal, #25 Someone Else's Result, #26 The Superlative. With no file, name a formula only by one of these, and say its template and example were not read.
+<!-- formulas:end -->
+
 ## Before you write
 
 1. Read `~/.claude/instagram/voice.md` if it exists. That is the user's voice
    profile: how they talk on camera, what they never say, who they are talking
    to. If it does not exist, ask for **three of their own reels**, transcribe or
-   read them, infer the voice, and write the file. A script in the wrong voice
+   read them, infer the voice, and write the file. If they have none to hand,
+   write it from what they have told you, say that you did, and offer them the
+   template (`templates/voice.md` beside Instagram's main page) for the rest. A script in the wrong voice
    is unusable, because they have to say it out loud.
 2. Read `hooks.json` in this folder. 26 formulas, each with a template, a filled
    example, the on-screen version, what it is for, and how it gets ruined.
    Four of them are in there because they kept turning up in real hooks, not
    because they completed a pattern.
-3. If the idea is thin, do not pad it. Ask one batched question: what happened,
-   to whom, and what did it cost or return. A Reel needs one specific true
-   thing. Get it before writing.
+3. If the idea is thin, do not pad it. Ask for what is missing one question at
+   a time, the one that matters most first: what happened, to whom, or what it
+   cost or returned. One question asks for one thing: "What did it cost you
+   before?", and only after their answer, "Who was it for?" Two asks joined by
+   "and" are two questions. A Reel needs one
+   specific true thing. Get it before writing.
 4. If `~/.claude/instagram/swipe.md` exists, read it. `/instagram-viral` writes that
    file, and it is the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
@@ -87,11 +126,15 @@ nothing else does.
 ## The loop
 
 **1. Pick three hooks, not one.** Run the idea through `hooks.json`, choose
-three formulas that genuinely fit it, and write the spoken line plus the
-on-screen line for each. Different formulas, not three rewrites of one.
+three formulas that genuinely fit it and what they told you, and write the
+spoken line plus the on-screen line for each. Where a formula needs a "before"
+they did not describe (how they worked before) or a number they did not give,
+pick another formula, or leave that part as a `{{blank}}`. Different formulas, not three rewrites of one.
 
 **2. Score them.** Put the three spoken lines in a file, one per line, and run
-`hookscore.py`. Show the user the ranking. If the top one is under 50, you do
+`hookscore.py`, with `--wpm` at their speaking rate if they talk fast or slow:
+the same rate `beats.py` takes, so the two agree on how long a hook is. Show the user the ranking, and give the
+winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
 not have the hook yet and no amount of editing fixes that.
 
 **3. Write the script** on the winning hook. Plain spoken language, the way the
@@ -100,13 +143,15 @@ rehearse.
 
 **4. Time it.** Run `beats.py script.txt --target {length}`. Fix every flag:
 a hook past 3 seconds, any beat over 4 seconds, a run of beats with nothing
-concrete in them, no loop. Re-run until it is clean.
+concrete in them, no loop. Re-run until it is clean. If you cut the hook to fit,
+score the new line again (`hookscore.py --hook "<the new line>"`) before you keep
+it: a cut can take out the very number or stake that made it score.
 
 **5. Clean it up.** Run the script through `/instagram-cleanup` before showing it. A
 written-sounding line is obvious the moment someone says it out loud.
 
 **6. Print the block.** The script in a fenced block, the on-screen text as a
-separate list with timings, and then:
+separate list with timings from `beats.py`'s last run on this script, and then:
 
 ```
 REEL READY
@@ -118,6 +163,12 @@ caption:    run /instagram-caption next
 
 Reply "yes" to log it, or tell me what to change.
 ```
+
+Every number in that block is this reel's own: the hook score and the length from the tools, and the cards
+counted one by one from your on-screen list (the 6 above is only the example's).
+
+That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
+posts), ask for that alone instead, and offer the log once it is answered.
 
 **7. Never publish.** This skill produces a script. The user shoots it and
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the

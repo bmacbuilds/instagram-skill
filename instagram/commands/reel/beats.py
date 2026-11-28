@@ -23,8 +23,13 @@ Usage
 
 import argparse
 import json
+import os
 import re
 import sys
+
+sys.dont_write_bytecode = True  # nothing is written into the skill's own folder
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import hookscore  # noqa: E402  the same window and the same spoken numbers as the hook scorer
 
 WORD_RE = re.compile(r"[A-Za-z0-9$%'’-]+")
 SENT_RE = re.compile(r"[^.!?]+[.!?]*")
@@ -37,9 +42,17 @@ STOPWORDS = {
     "will", "can", "at", "as", "by", "from", "out", "up", "off", "one", "all",
 }
 
-HOOK_WINDOW = 3.0        # seconds. Past this, the thumb has already decided.
+HOOK_WINDOW = hookscore.HOOK_SECONDS  # seconds. Past this, the thumb has already decided.
 MAX_BEAT = 4.0           # seconds on one idea with no change on screen.
 ABSTRACT_RUN = 3         # beats in a row with nothing checkable in them.
+
+
+def concrete(text):
+    """Numbers, prices and names a viewer could check, spoken ones included: "five hours" is as concrete as "5 hours",
+    as the hook scorer counts it."""
+    spoken = [w for w in (x.lower().strip("'’") for x in words(text))
+              if w in hookscore.SPOKEN_NUMBERS or w in hookscore.MONEY_WORDS]
+    return len(CONCRETE_RE.findall(text)) + len(spoken)
 
 
 def words(text):
@@ -98,7 +111,7 @@ def analyse(raw, wpm=165, target=None):
             "dur": round(dur, 2),
             "words": n,
             "text": text,
-            "concrete": len(CONCRETE_RE.findall(text)),
+            "concrete": concrete(text),
             "label": "",
             "flags": [],
         })

@@ -118,21 +118,36 @@ def words(text):
     return WORD_RE.findall(re.sub(r"(?<=\d),(?=\d)", "", text))
 
 
-def check_length(text):
-    """A hook has to land before the thumb moves. Roughly two seconds."""
+# The hook has to land inside the same window beats.py times it against, at the same speaking rate, so a hook that
+# scores well here is never flagged as too long there.
+HOOK_SECONDS = 3.0
+DEFAULT_WPM = 165
+
+
+def max_hook_words(wpm=DEFAULT_WPM):
+    """The most words that can be said inside HOOK_SECONDS at this rate: 8 at 165 words a minute."""
+    return int(HOOK_SECONDS * wpm / 60)
+
+
+def check_length(text, wpm=DEFAULT_WPM):
+    """A hook has to land before the thumb moves: inside three seconds, said at the speaker's own rate."""
     w = words(text)
     n = len(w)
-    secs = n / 2.75                      # ~165 words per minute, spoken
+    top = max_hook_words(wpm)
+    least = min(5, top)                  # a slow speaker's three seconds can hold fewer than five words
+    want = f"{least}-{top}" if least < top else f"{top}"
+    secs = n / (wpm / 60.0)
     chars = len(text.strip())
-    if 5 <= n <= 12:
+    if least <= n <= top:
         score = 100.0
-    elif n < 5:
-        score = clamp(100 - (5 - n) * 20)
+    elif n < least:
+        score = clamp(100 - (least - n) * 20)
     else:
-        score = clamp(100 - (n - 12) * 11)
+        score = clamp(100 - (n - top) * 11)
     if chars > 60:                       # two lines of big on-screen text
         score -= 12
-    return clamp(score), f"{n} words, {chars} chars, ~{secs:.1f}s spoken (want 5-12 words)"
+    return clamp(score), (f"{n} words, {chars} chars, ~{secs:.1f}s spoken at {wpm:g} wpm (want {want} words, "
+                          f"under {HOOK_SECONDS:g}s: beats.py flags a longer hook)")
 
 
 def check_specificity(text):
@@ -213,9 +228,9 @@ def check_address(text):
 CHECKS = ["LENGTH", "SPECIFICITY", "STAKES", "FRONTLOAD", "ADDRESS"]
 
 
-def run(text):
+def run(text, wpm=DEFAULT_WPM):
     results = {
-        "LENGTH": check_length(text),
+        "LENGTH": check_length(text, wpm),
         "SPECIFICITY": check_specificity(text),
         "STAKES": check_stakes(text),
         "FRONTLOAD": check_frontload(text),
@@ -273,6 +288,8 @@ def main():
     ap.add_argument("input", nargs="?", default="-", help="file with one hook per line, or -")
     ap.add_argument("--hook", help="score a single hook given on the command line")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--wpm", type=float, default=DEFAULT_WPM,
+                    help="speaking rate, the same as beats.py's (default %d)" % DEFAULT_WPM)
     args = ap.parse_args()
 
     if args.hook:
@@ -286,7 +303,7 @@ def main():
 
     payload = []
     for line in lines:
-        results, overall, verdict, flags = run(line)
+        results, overall, verdict, flags = run(line, args.wpm)
         payload.append({
             "hook": line,
             "checks": {k: {"score": round(v[0], 1), "detail": v[1]} for k, v in results.items()},

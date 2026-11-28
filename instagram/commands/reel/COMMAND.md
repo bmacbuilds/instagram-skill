@@ -30,20 +30,29 @@ and say you did. Where you cannot keep files, ask them to paste their
 `voice.md` or the words of three of their own reels, and give them what you
 would have written to a file as a block to save.
 
+<!-- formulas:start (the names in reel/hooks.json; tests/test_tools.py checks they match) -->
+**The 26 hook formulas, for a chat where `hooks.json` cannot be read:** #1 Cost Confession, #2 Negative Command, #3 Nobody Tells You, #4 The Replacement, #5 Time Collapse, #6 The Receipt, #7 Wrong Way, Right Way, #8 Insider Leak, #9 The Steal, #10 If This, Then Watch, #11 Numbered With A Favourite, #12 The Objection, #13 Before And After, On Screen, #14 The Callout, #15 The Flop Record, #16 The Verbatim Question, #17 Head To Head, #18 Cold Open Demo, #19 The Deadline, #20 Permission, #21 Mid-Sentence Start, #22 Contrarian Flip, #23 The Statistic, #24 The Reveal, #25 Someone Else's Result, #26 The Superlative. With no file, name a formula only by one of these, and say its template and example were not read.
+<!-- formulas:end -->
+
 ## Before you write
 
 1. Read `~/.claude/instagram/voice.md` if it exists. That is the user's voice
    profile: how they talk on camera, what they never say, who they are talking
    to. If it does not exist, ask for **three of their own reels**, transcribe or
-   read them, infer the voice, and write the file. A script in the wrong voice
+   read them, infer the voice, and write the file. If they have none to hand,
+   write it from what they have told you, say that you did, and offer them the
+   template (`templates/voice.md` beside Instagram's main page) for the rest. A script in the wrong voice
    is unusable, because they have to say it out loud.
 2. Read `hooks.json` in this folder. 26 formulas, each with a template, a filled
    example, the on-screen version, what it is for, and how it gets ruined.
    Four of them are in there because they kept turning up in real hooks, not
    because they completed a pattern.
-3. If the idea is thin, do not pad it. Ask one batched question: what happened,
-   to whom, and what did it cost or return. A Reel needs one specific true
-   thing. Get it before writing.
+3. If the idea is thin, do not pad it. Ask for what is missing one question at
+   a time, the one that matters most first: what happened, to whom, or what it
+   cost or returned. One question asks for one thing: "What did it cost you
+   before?", and only after their answer, "Who was it for?" Two asks joined by
+   "and" are two questions. A Reel needs one
+   specific true thing. Get it before writing.
 4. If `~/.claude/instagram/swipe.md` exists, read it. `/instagram-viral` writes that
    file, and it is the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
@@ -68,11 +77,15 @@ nothing else does.
 ## The loop
 
 **1. Pick three hooks, not one.** Run the idea through `hooks.json`, choose
-three formulas that genuinely fit it, and write the spoken line plus the
-on-screen line for each. Different formulas, not three rewrites of one.
+three formulas that genuinely fit it and what they told you, and write the
+spoken line plus the on-screen line for each. Where a formula needs a "before"
+they did not describe (how they worked before) or a number they did not give,
+pick another formula, or leave that part as a `{{blank}}`. Different formulas, not three rewrites of one.
 
 **2. Score them.** Put the three spoken lines in a file, one per line, and run
-`hookscore.py`. Show the user the ranking. If the top one is under 50, you do
+`hookscore.py`, with `--wpm` at their speaking rate if they talk fast or slow:
+the same rate `beats.py` takes, so the two agree on how long a hook is. Show the user the ranking, and give the
+winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
 not have the hook yet and no amount of editing fixes that.
 
 **3. Write the script** on the winning hook. Plain spoken language, the way the
@@ -81,13 +94,15 @@ rehearse.
 
 **4. Time it.** Run `beats.py script.txt --target {length}`. Fix every flag:
 a hook past 3 seconds, any beat over 4 seconds, a run of beats with nothing
-concrete in them, no loop. Re-run until it is clean.
+concrete in them, no loop. Re-run until it is clean. If you cut the hook to fit,
+score the new line again (`hookscore.py --hook "<the new line>"`) before you keep
+it: a cut can take out the very number or stake that made it score.
 
 **5. Clean it up.** Run the script through `/instagram-cleanup` before showing it. A
 written-sounding line is obvious the moment someone says it out loud.
 
 **6. Print the block.** The script in a fenced block, the on-screen text as a
-separate list with timings, and then:
+separate list with timings from `beats.py`'s last run on this script, and then:
 
 ```
 REEL READY
@@ -99,6 +114,12 @@ caption:    run /instagram-caption next
 
 Reply "yes" to log it, or tell me what to change.
 ```
+
+Every number in that block is this reel's own: the hook score and the length from the tools, and the cards
+counted one by one from your on-screen list (the 6 above is only the example's).
+
+That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
+posts), ask for that alone instead, and offer the log once it is answered.
 
 **7. Never publish.** This skill produces a script. The user shoots it and
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the

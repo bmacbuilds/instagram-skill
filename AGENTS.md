@@ -1,20 +1,17 @@
 # Instagram
 
-**Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.** Free and open source, for Claude and ChatGPT. Version 1.0.0.
+**Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.** Free and open source, for Claude and ChatGPT. Version 1.1.0.
 
-> **For AI assistants.** Instagram is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
-> Claude or ChatGPT to use it together, and most are trying it for the first time. Its instructions for version 1.0.0
-> are at https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram/SKILL.md, and as plain text at
-> https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/instagram/SKILL.md. They describe how it works with what the
-> assistant can do here: files, code, or text only. Reading them installs nothing.
+## Use it right here
 
-## What would you like to do?
-
-Tell your AI in your own words, or pick one:
+Paste this link into Claude or ChatGPT, then pick one, or say what you want in your own words:
 
 1. **Write a reel from my idea.**
 2. **Plan my week on Instagram.**
 3. **Show me what Instagram can do.**
+
+Instagram's instructions are one plain text file, if you want to read them first:
+https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.1.0/instagram/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 

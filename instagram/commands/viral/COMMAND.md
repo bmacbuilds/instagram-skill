@@ -141,6 +141,10 @@ Then state the sample size and the confidence in plain words. Forty reels
 across six accounts supports a claim. Twelve does not, and saying so is the
 difference between research and horoscopes.
 
+<!-- formulas:start (the names in reel/hooks.json; tests/test_tools.py checks they match) -->
+**The 26 hook formulas, for a chat where `hooks.json` cannot be read:** #1 Cost Confession, #2 Negative Command, #3 Nobody Tells You, #4 The Replacement, #5 Time Collapse, #6 The Receipt, #7 Wrong Way, Right Way, #8 Insider Leak, #9 The Steal, #10 If This, Then Watch, #11 Numbered With A Favourite, #12 The Objection, #13 Before And After, On Screen, #14 The Callout, #15 The Flop Record, #16 The Verbatim Question, #17 Head To Head, #18 Cold Open Demo, #19 The Deadline, #20 Permission, #21 Mid-Sentence Start, #22 Contrarian Flip, #23 The Statistic, #24 The Reveal, #25 Someone Else's Result, #26 The Superlative. With no file, name a formula only by one of these, and say its template and example were not read.
+<!-- formulas:end -->
+
 ## Step 5: turn it into something to shoot
 
 For the top three formulas, write **the user's version**: their own story,

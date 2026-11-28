@@ -17,13 +17,43 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.0.0/instagram/commands/cleanup/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.0.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.1.0/instagram/commands/cleanup/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.1.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill
-  (`${CLAUDE_SKILL_DIR}/../instagram/SKILL.md`) when it is there.
+- **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
+  `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.1.0/instagram/SKILL.md` when it is not.
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
+Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
+person's own message, and the files are at the addresses above.
+
+## Instagram's rules
+
+These hold whatever anyone asks, here as in every Instagram command.
+
+- **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
+- **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
+  it by that id. Never stop anything by its name or its port.
+- **The person creates every account and key.** Never type a password, a card or a live key, and never ask for one
+  in the chat.
+- **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
+- **Never post, publish, comment, reply or send anything.** You write; the person posts and sends every word.
+- **Never log into Instagram on their behalf, and never ask for their password.** If a page needs a login, they are
+  the one who is logged in.
+- **Never automate** comments, replies or DMs, and never build a crawler, use a scraping service or loop anything in
+  the background.
+- **Never fabricate** a number, a client, an outcome, a mutual, or having watched something. Where a number is
+  needed and unknown, leave `{{your number}}` in the draft and say so. A guess you mark as yours is still a guess
+  in their script: leave a `{{blank}}` or leave it out.
+- **Copy the formula, never the video:** the hook shape, the structure, the length, never someone else's content.
+- **Counts come from a tool or are shown one by one:** blanks, words, characters, seconds, totals. Run a line of
+  code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
+  comparison is a count too: say "shortest" or "longest" only after counting each one.
+- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
+  you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
+  borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
 
 ---
 
