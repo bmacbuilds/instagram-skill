@@ -19,7 +19,7 @@ param(
 $ErrorActionPreference = "Stop"
 $Fallback = "bmac-instagram"
 $ReleaseUrl = if ($env:INSTAGRAM_RELEASE_URL) { $env:INSTAGRAM_RELEASE_URL } else {
-  "https://github.com/bmacbuilds/instagram-skill/archive/refs/tags/v1.3.0.zip" }
+  "https://github.com/bmacbuilds/instagram-skill/archive/refs/tags/v1.4.0.zip" }
 $Marker = ".instagram-install"
 $Commands = @("reel", "viral", "caption", "carousel", "story", "profile", "plan", "cleanup", "comment", "reply", "dm", "repurpose", "audit")   # written by scripts/sync.py from skill.json
 

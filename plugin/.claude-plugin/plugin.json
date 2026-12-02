@@ -1,0 +1,22 @@
+{
+  "name": "instagram",
+  "description": "Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.",
+  "version": "1.4.0",
+  "author": {
+    "name": "Brian MacDonald",
+    "url": "https://github.com/bmacbuilds"
+  },
+  "homepage": "https://github.com/bmacbuilds/instagram-skill",
+  "repository": "https://github.com/bmacbuilds/instagram-skill",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "reels",
+    "captions",
+    "content",
+    "social-media"
+  ]
+}
