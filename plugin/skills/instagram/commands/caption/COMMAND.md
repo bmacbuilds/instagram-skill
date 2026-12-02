@@ -9,6 +9,8 @@ description: >-
 
 # Write the caption
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/instagram-skill
+
 One tool lives in this folder and it runs:
 
 ```bash

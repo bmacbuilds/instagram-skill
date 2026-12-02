@@ -1,6 +1,6 @@
 # Instagram
 
-**Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.** Free and open source, for Claude and ChatGPT. Version 1.5.0.
+**Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.** Free and open source, for Claude and ChatGPT. Version 1.5.1.
 
 No sign-up, no install and nothing sent to us.
 
@@ -10,19 +10,19 @@ the table links each one's own instructions.
 <!-- directory:start (written by scripts/sync.py) -->
 | What it does | Ask for | Command | Its instructions |
 | --- | --- | --- | --- |
-| **Write a reel** | Write a reel from my idea | `/instagram-reel` | [reel](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-reel/SKILL.md) |
-| **Find what is working in my niche** | Find the reels working in my niche | `/instagram-viral` | [viral](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-viral/SKILL.md) |
-| **Write the caption** | Write the caption for my post | `/instagram-caption` | [caption](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-caption/SKILL.md) |
-| **Build a carousel** | Turn this into a carousel | `/instagram-carousel` | [carousel](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-carousel/SKILL.md) |
-| **Write today's stories** | Plan my stories for today | `/instagram-story` | [story](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-story/SKILL.md) |
-| **Score and fix my profile** | Score and fix my profile | `/instagram-profile` | [profile](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-profile/SKILL.md) |
-| **Plan my week** | Plan my week on Instagram | `/instagram-plan` | [plan](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-plan/SKILL.md) |
-| **Clean up a draft** | Clean up this draft before it goes out | `/instagram-cleanup` | [cleanup](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-cleanup/SKILL.md) |
-| **Comment on someone's post** | Write a comment on this post | `/instagram-comment` | [comment](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-comment/SKILL.md) |
-| **Reply to my comments** | Reply to the comments on my post | `/instagram-reply` | [reply](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-reply/SKILL.md) |
-| **Write a DM** | Write the DM to send | `/instagram-dm` | [dm](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-dm/SKILL.md) |
-| **Turn one long piece into a week of posts** | Turn my video or post into a week of reels | `/instagram-repurpose` | [repurpose](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-repurpose/SKILL.md) |
-| **Read what worked** | Tell me what worked in my posts | `/instagram-audit` | [audit](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/instagram-audit/SKILL.md) |
+| **Write a reel** | Write a reel from my idea | `/instagram-reel` | [reel](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-reel/SKILL.md) |
+| **Find what is working in my niche** | Find the reels working in my niche | `/instagram-viral` | [viral](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-viral/SKILL.md) |
+| **Write the caption** | Write the caption for my post | `/instagram-caption` | [caption](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-caption/SKILL.md) |
+| **Build a carousel** | Turn this into a carousel | `/instagram-carousel` | [carousel](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-carousel/SKILL.md) |
+| **Write today's stories** | Plan my stories for today | `/instagram-story` | [story](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-story/SKILL.md) |
+| **Score and fix my profile** | Score and fix my profile | `/instagram-profile` | [profile](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-profile/SKILL.md) |
+| **Plan my week** | Plan my week on Instagram | `/instagram-plan` | [plan](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-plan/SKILL.md) |
+| **Clean up a draft** | Clean up this draft before it goes out | `/instagram-cleanup` | [cleanup](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-cleanup/SKILL.md) |
+| **Comment on someone's post** | Write a comment on this post | `/instagram-comment` | [comment](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-comment/SKILL.md) |
+| **Reply to my comments** | Reply to the comments on my post | `/instagram-reply` | [reply](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-reply/SKILL.md) |
+| **Write a DM** | Write the DM to send | `/instagram-dm` | [dm](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-dm/SKILL.md) |
+| **Turn one long piece into a week of posts** | Turn my video or post into a week of reels | `/instagram-repurpose` | [repurpose](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-repurpose/SKILL.md) |
+| **Read what worked** | Tell me what worked in my posts | `/instagram-audit` | [audit](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram-audit/SKILL.md) |
 <!-- directory:end -->
 
 ## Install, update and remove
@@ -56,25 +56,25 @@ Then type `/instagram`. If another skill already uses that name, type `/instagra
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.0/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.0/install.ps1 -OutFile "$env:TEMP\instagram-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\instagram-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/install.ps1 -OutFile "$env:TEMP\instagram-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\instagram-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/install.sh) or the
-[Windows installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/install.ps1) first. Each adds Instagram's own folders to
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/install.ps1) first. Each adds Instagram's own folders to
 your Claude Code skills and changes nothing else, and never replaces a skill that is not Instagram without asking you.
 
 Then open Claude Code and type `/instagram`.
 
-**Update** to this version, 1.5.0 (Mac or Linux):
+**Update** to this version, 1.5.1 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.0/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -82,7 +82,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/instagram`?** Install Instagram as `/bmac-instagram` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.0/install.sh | bash -s -- --name bmac-instagram
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/install.sh | bash -s -- --name bmac-instagram
 ```
 
 On Windows, add ` -Name bmac-instagram` to the end of the Windows install line.
@@ -90,10 +90,10 @@ On Windows, add ` -Name bmac-instagram` to the end of the Windows install line.
 **Remove it.** Nothing you made with it is ever touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.0/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -148,7 +148,7 @@ this page. To remove it, delete it in Claude's skill settings.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.0/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/NOTICE)
 
 Instagram is free. Any usage limits or plan requirements are those of the AI app you use. This project is not
 affiliated with Anthropic or OpenAI; Claude and ChatGPT are trademarks of their owners.
