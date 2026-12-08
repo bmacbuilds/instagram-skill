@@ -54,6 +54,8 @@ These hold whatever anyone asks, in every command.
   code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
   comparison is a count too: say "shortest" or "longest" only after counting each one.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
+  An extra you would like but do not need ("send me three of your reels", "tell me what is in the template") is an
+  ask too: it waits for a later message. A message that ends a reel asks one thing.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which

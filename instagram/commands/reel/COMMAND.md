@@ -131,6 +131,15 @@ counted one by one from your on-screen list (the 6 above is only the example's).
 That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
 posts), ask for that alone instead, and offer the log once it is answered.
 
+The `cleanup:` line is the last cleanup run's own report, on the script exactly as shown. If that run still finds a
+stock phrase or a sentence shape, fix it and run it again, or say what it still finds; never "0 left" over a run that
+found some. When you say what a beat does ("the loop echoes the hook"), quote the beat.
+
+The message that shows a script holds only these, in this order: the hooks (first draft only), the script, the
+on-screen list, the block, the list of your own lines, the files line when the message names a file you made (the
+main page's words, exactly), and its one ask. Nothing else: no extra you would like ("send me a few reels whenever
+you like"), no note on what would help. One ask is one thing: two joined by "and" are two.
+
 **7. Never publish.** This skill produces a script. The user shoots it and
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the
 hook formula used and the first line, so `/instagram-audit` has a history later.

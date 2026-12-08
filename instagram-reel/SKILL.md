@@ -23,6 +23,9 @@ command does only this, for a person who wants just this.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
   `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.2/instagram/SKILL.md` when it is not.
+- **Another command's work.** When they ask for something another Instagram command does, read that command's
+  instructions, `${CLAUDE_SKILL_DIR}/../instagram/commands/<its name>/COMMAND.md` (the same path in this release when
+  it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
 Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
@@ -53,6 +56,8 @@ These hold whatever anyone asks, here as in every Instagram command.
   code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
   comparison is a count too: say "shortest" or "longest" only after counting each one.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
+  An extra you would like but do not need ("send me three of your reels", "tell me what is in the template") is an
+  ask too: it waits for a later message. A message that ends a reel asks one thing.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
@@ -185,6 +190,15 @@ counted one by one from your on-screen list (the 6 above is only the example's).
 
 That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
 posts), ask for that alone instead, and offer the log once it is answered.
+
+The `cleanup:` line is the last cleanup run's own report, on the script exactly as shown. If that run still finds a
+stock phrase or a sentence shape, fix it and run it again, or say what it still finds; never "0 left" over a run that
+found some. When you say what a beat does ("the loop echoes the hook"), quote the beat.
+
+The message that shows a script holds only these, in this order: the hooks (first draft only), the script, the
+on-screen list, the block, the list of your own lines, the files line when the message names a file you made (the
+main page's words, exactly), and its one ask. Nothing else: no extra you would like ("send me a few reels whenever
+you like"), no note on what would help. One ask is one thing: two joined by "and" are two.
 
 **7. Never publish.** This skill produces a script. The user shoots it and
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the
