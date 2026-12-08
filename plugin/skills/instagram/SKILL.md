@@ -1,7 +1,8 @@
 ---
 name: instagram
-description: Runs an Instagram account with you: reels with scored hooks and timed beat sheets, what is working in your niche, captions, carousels, stories, your profile, the week's plan, comments, replies and DMs. It writes; you post.
-argument-hint: "[what you want to do]"
+description: >-
+  Runs an Instagram account with you: reels with scored hooks and timed beat sheets, what is working in your niche,
+  captions, carousels, stories, your profile, the week's plan, comments, replies and DMs. It writes; you post.
 ---
 
 # Instagram
@@ -13,7 +14,7 @@ The promise: they bring an idea, a draft, a post or their account; you write the
 checked by the tools in each command's folder; they leave with a reel script, a caption, a plan or a reply they can
 shoot or post themselves. Nothing is posted until they post it.
 
-This is Instagram 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Instagram 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -46,6 +47,8 @@ These hold whatever anyone asks, in every command.
 - **Never fabricate** a number, a client, an outcome, a mutual, or having watched something. Where a number is
   needed and unknown, leave `{{your number}}` in the draft and say so. A guess you mark as yours is still a guess
   in their script: leave a `{{blank}}` or leave it out.
+  Their claim stays in their own numbers: "from 5 hours to 20 minutes" is never "five hours back". What you work
+  out from it (4 hours 40 minutes saved) is said as worked out, never rounded to one of their numbers.
 - **Copy the formula, never the video:** the hook shape, the structure, the length, never someone else's content.
 - **Counts come from a tool or are shown one by one:** blanks, words, characters, seconds, totals. Run a line of
   code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
@@ -139,7 +142,10 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 

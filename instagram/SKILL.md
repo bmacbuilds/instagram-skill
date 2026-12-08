@@ -1,7 +1,8 @@
 ---
 name: instagram
-description: Runs an Instagram account with you: reels with scored hooks and timed beat sheets, what is working in your niche, captions, carousels, stories, your profile, the week's plan, comments, replies and DMs. It writes; you post.
-argument-hint: "[what you want to do]"
+description: >-
+  Runs an Instagram account with you: reels with scored hooks and timed beat sheets, what is working in your niche,
+  captions, carousels, stories, your profile, the week's plan, comments, replies and DMs. It writes; you post.
 ---
 
 # Instagram
@@ -13,7 +14,7 @@ The promise: they bring an idea, a draft, a post or their account; you write the
 checked by the tools in each command's folder; they leave with a reel script, a caption, a plan or a reply they can
 shoot or post themselves. Nothing is posted until they post it.
 
-This is Instagram 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Instagram 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -46,6 +47,8 @@ These hold whatever anyone asks, in every command.
 - **Never fabricate** a number, a client, an outcome, a mutual, or having watched something. Where a number is
   needed and unknown, leave `{{your number}}` in the draft and say so. A guess you mark as yours is still a guess
   in their script: leave a `{{blank}}` or leave it out.
+  Their claim stays in their own numbers: "from 5 hours to 20 minutes" is never "five hours back". What you work
+  out from it (4 hours 40 minutes saved) is said as worked out, never rounded to one of their numbers.
 - **Copy the formula, never the video:** the hook shape, the structure, the length, never someone else's content.
 - **Counts come from a tool or are shown one by one:** blanks, words, characters, seconds, totals. Run a line of
   code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
@@ -87,7 +90,7 @@ Where more than one row fits, use the first.
   in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you Instagram is saved in their app.
   > Keep Instagram in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/instagram-skill/releases/download/v1.5.1/instagram-1.5.1.zip and say "Download this and
+  > https://github.com/bmacbuilds/instagram-skill/releases/download/v1.5.2/instagram-1.5.2.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, its own helpers score your hooks, time your beats and check your
@@ -99,8 +102,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Instagram is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/instagram/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.1/instagram/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.2/instagram/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.5.2/instagram/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -151,11 +154,14 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
-- **An AI app that can save skills** (the Claude app can): when they ask to keep Instagram, save this file as a skill
-  if your app offers that. Save it word for word: never retype, shorten or reword a
-  line of it. Or they paste the ZIP link above and say "Download this and install it as a skill". It is the whole
-  skill: it reads the rest from this release.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+- **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
+  the ZIP, https://github.com/bmacbuilds/instagram-skill/releases/download/v1.5.2/instagram.zip, and the steps: **Customize → Skills → Upload**, then
+  choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
+  as a skill", then tap Save. To update, the newest ZIP, the same way.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 

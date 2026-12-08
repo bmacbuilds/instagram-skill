@@ -103,6 +103,10 @@ it: a cut can take out the very number or stake that made it score.
 **5. Clean it up.** Run the script through `/instagram-cleanup` before showing it. A
 written-sounding line is obvious the moment someone says it out loud.
 
+Then read every line that holds a number against what they told you, word for word. A before-and-after claim is said
+whole ("from 5 hours to 20 minutes") or as its worked difference ("4 hours 40 back"). A line that keeps only one end
+of it ("Five hours, gone", "5 hours back") changes their claim: rewrite it before you show the script.
+
 **6. Print the block.** The script in a fenced block, the on-screen text as a
 separate list with timings from `beats.py`'s last run on this script, and then:
 
@@ -116,6 +120,12 @@ caption:    run /instagram-caption next
 
 Reply "yes" to log it, or tell me what to change.
 ```
+
+The "Reply \"yes\" to log it" line ends only a message that asks nothing else. While the script still has a blank
+to fill, ask for that one thing and leave the log line out; it comes once the script is whole.
+
+With no tool to time it, the length line reads `length:     not timed (no tool here)` and nothing more: no estimate,
+no "likely under 30s". The same for a hook score.
 
 Every number in that block is this reel's own: the hook score and the length from the tools, and the cards
 counted one by one from your on-screen list (the 6 above is only the example's).
