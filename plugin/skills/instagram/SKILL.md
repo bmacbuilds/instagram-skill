@@ -1,8 +1,9 @@
 ---
 name: instagram
 description: >-
-  Runs an Instagram account with you: reels with scored hooks and timed beat sheets, what is working in your niche,
-  captions, carousels, stories, your profile, the week's plan, comments, replies and DMs. It writes; you post.
+  Runs an Instagram account with you: today's round on one page, reels with scored hooks and timed beat sheets, what
+  is working in your niche, captions, carousels, stories, your profile, the week's plan, comments, replies and DMs.
+  It writes; you post.
 ---
 
 # Instagram
@@ -14,7 +15,7 @@ The promise: they bring an idea, a draft, a post or their account; you write the
 checked by the tools in each command's folder; they leave with a reel script, a caption, a plan or a reply they can
 shoot or post themselves. Nothing is posted until they post it.
 
-This is Instagram 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Instagram 1.6.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -53,9 +54,14 @@ These hold whatever anyone asks, in every command.
 - **Counts come from a tool or are shown one by one:** blanks, words, characters, seconds, totals. Run a line of
   code where you can, and say so; where code cannot run, list what you counted. Never give a count from memory. A
   comparison is a count too: say "shortest" or "longest" only after counting each one.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An invitation is an
+  ask too ("change either if it isn't true", "say so if you'd rather cut it", "rewrite any that isn't true"), and two
+  things joined by "and" are two. Before a message goes, read it for asks: keep the first and cut the rest. An
+  assumption is stated as one ("I timed it at 180 words a minute."), never followed by "tell me if that's wrong".
   An extra you would like but do not need ("send me three of your reels", "tell me what is in the template") is an
-  ask too: it waits for a later message. A message that ends a reel asks one thing.
+  ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
+  "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
+  approve, I'll log it"): the one question says it, or it waits.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
@@ -104,6 +110,7 @@ Each command's full instructions are one file. Read the file for the command the
 <!-- commands:start (written by scripts/sync.py) -->
 | Command | They ask for | Its instructions |
 | --- | --- | --- |
+| `/instagram-today` | Today's Instagram round | `${CLAUDE_SKILL_DIR}/commands/today/COMMAND.md` |
 | `/instagram-reel` | Write a reel from my idea | `${CLAUDE_SKILL_DIR}/commands/reel/COMMAND.md` |
 | `/instagram-viral` | Find the reels working in my niche | `${CLAUDE_SKILL_DIR}/commands/viral/COMMAND.md` |
 | `/instagram-caption` | Write the caption for my post | `${CLAUDE_SKILL_DIR}/commands/caption/COMMAND.md` |
@@ -144,7 +151,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.

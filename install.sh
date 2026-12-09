@@ -14,9 +14,9 @@ set -euo pipefail
 
 NAME="instagram"
 FALLBACK="bmac-instagram"
-RELEASE_URL="${INSTAGRAM_RELEASE_URL:-https://github.com/bmacbuilds/instagram-skill/archive/refs/tags/v1.5.2.tar.gz}"
+RELEASE_URL="${INSTAGRAM_RELEASE_URL:-https://github.com/bmacbuilds/instagram-skill/archive/refs/tags/v1.6.0.tar.gz}"
 MARKER=".instagram-install"
-COMMANDS="reel viral caption carousel story profile plan cleanup comment reply dm repurpose audit"   # written by scripts/sync.py from skill.json
+COMMANDS="today reel viral caption carousel story profile plan cleanup comment reply dm repurpose audit"   # written by scripts/sync.py from skill.json
 FROM="" UPDATE=0 REPLACE=0 ASSUME_YES=0
 
 say() { printf '%s\n' "$*"; }

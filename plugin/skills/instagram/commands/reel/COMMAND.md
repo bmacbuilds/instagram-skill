@@ -86,8 +86,12 @@ pick another formula, or leave that part as a `{{blank}}`. Different formulas, n
 
 **2. Score them.** Put the three spoken lines in a file, one per line, and run
 `hookscore.py`, with `--wpm` at their speaking rate if they talk fast or slow:
-the same rate `beats.py` takes, so the two agree on how long a hook is. Show the user the ranking, and give the
-winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
+the same rate `beats.py` takes, so the two agree on how long a hook is. Show the user the ranking as `hookscore.py`
+printed it, each line and its score copied from the output, never retyped; a line you change is scored again before
+you give its score. Never compare hooks in words ("the weakest", "two stronger ones") or sum up earlier rounds
+("the first two sets scored weak"), and say nothing about the scoring runs themselves (which run a score came from,
+how many there were, what scored before): the printed ranking says it. A position the tool did not print (a line number, a
+paragraph) is never given. Give the winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
 not have the hook yet and no amount of editing fixes that.
 
 **3. Write the script** on the winning hook. Plain spoken language, the way the
@@ -105,10 +109,14 @@ written-sounding line is obvious the moment someone says it out loud.
 
 Then read every line that holds a number against what they told you, word for word. A before-and-after claim is said
 whole ("from 5 hours to 20 minutes") or as its worked difference ("4 hours 40 back"). A line that keeps only one end
-of it ("Five hours, gone", "5 hours back") changes their claim: rewrite it before you show the script.
+of it ("Five hours, gone", "5 hours back", "five hours a proposal you could spend") changes their claim: rewrite it
+before you show the script. So does a line on what the saved time goes to ("now that time goes to design") unless
+they said it, and joining two of their facts into one ("I cut one proposal from 5 hours to 20 minutes" when the 20
+minutes was the next proposal).
 
 **6. Print the block.** The script in a fenced block, the on-screen text as a
-separate list with timings from `beats.py`'s last run on this script, and then:
+separate list with timings from `beats.py`'s last run on this script (a changed line means a new run, and every
+card's time is taken from it again), and then:
 
 ```
 REEL READY
@@ -121,14 +129,18 @@ caption:    run /instagram-caption next
 Reply "yes" to log it, or tell me what to change.
 ```
 
-The "Reply \"yes\" to log it" line ends only a message that asks nothing else. While the script still has a blank
-to fill, ask for that one thing and leave the log line out; it comes once the script is whole.
+The "Reply \"yes\" to log it" line ends only a message that asks nothing else, and nothing comes after it: no "tell
+me your real rate" or "tell me if a line doesn't sound like you" beside it, and no sentence that counts the blanks. While the script still has a blank to fill, ask for that one thing
+and leave the log line out; it comes once the script is whole. The header line is exactly "REEL READY", with
+nothing after it.
 
 With no tool to time it, the length line reads `length:     not timed (no tool here)` and nothing more: no estimate,
 no "likely under 30s". The same for a hook score.
 
 Every number in that block is this reel's own: the hook score and the length from the tools, and the cards
-counted one by one from your on-screen list (the 6 above is only the example's).
+counted one by one from your on-screen list (the 6 above is only the example's). No other heading carries a count,
+no card carries a word count, and no sentence counts their words ("six words or fewer") or compares versions' scores
+("earlier versions scored lower").
 
 That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
 posts), ask for that alone instead, and offer the log once it is answered.

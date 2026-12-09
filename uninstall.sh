@@ -2,7 +2,7 @@
 # Removes Instagram: only the skill folders our installer marked as ours. Nothing you made with it is ever touched.
 set -euo pipefail
 MARKER=".instagram-install"
-COMMANDS="reel viral caption carousel story profile plan cleanup comment reply dm repurpose audit"   # written by scripts/sync.py from skill.json
+COMMANDS="today reel viral caption carousel story profile plan cleanup comment reply dm repurpose audit"   # written by scripts/sync.py from skill.json
 removed=0
 for base in instagram bmac-instagram; do
   for name in "$base" $(for s in $COMMANDS; do printf '%s-%s ' "$base" "$s"; done); do
