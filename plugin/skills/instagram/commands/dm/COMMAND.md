@@ -47,8 +47,22 @@ If there is no trigger, there is no message. Say so.
 
 ## The keyword delivery
 
-The most common DM in this pack and the easiest to ruin. They commented one
-word. They are expecting the thing. So:
+The most common DM in this pack and the easiest to lose. They commented one
+word and they are expecting the thing. It goes in plain text, never a button
+or quick replies, in this order:
+
+```
+Reply YES and I'll send it over.
+```
+
+Message one carries no link and no button. On some accounts Instagram will not
+deliver a message with a button to someone who comments but does not follow,
+and a comment allows one private reply, so a refused first message is lost for
+good. Plain text always lands, and their reply opens the conversation: from
+then on you can message them, and Instagram can tell whether they follow.
+
+When they reply, check whether they follow. If they do, send the thing, with
+the link as text:
 
 ```
 {their name}, here it is: {the thing, or the link}.
@@ -58,15 +72,23 @@ word. They are expecting the thing. So:
 {one question they can answer in four words}
 ```
 
-Send the thing **first**, in message one, with no gate. A keyword post that
-delivers a "before I send it, can I ask what you do?" is a bait and switch and
-it is remembered. The question at the end is what starts the conversation, and
-it is optional for them.
+If they do not follow yet:
+
+```
+Follow me, then reply YES.
+```
+
+Each time they reply, check again: following, send the thing; still not
+following, send that line again. Never anything else in between: a "before I
+send it, can I ask what you do?" is a bait and switch and it is remembered. The
+question at the end of the thing is what starts the conversation, and it is
+optional for them.
 
 Automated keyword replies are a supported feature for professional accounts,
-through Instagram's own tools or an approved partner. Using that is fine.
-Sending unsolicited bulk DMs is not, and it is the fastest route to a
-restricted account.
+through Instagram's own tools or an approved partner. Using that is fine: set
+it up the same way, a plain-text first message, the follow check on their
+reply, the link as text. Sending unsolicited bulk DMs is not, and it is the
+fastest route to a restricted account.
 
 ## The first message to someone warm
 
@@ -112,6 +134,7 @@ Then stop. A third converts nobody and costs the relationship.
 
 ## Output
 
-The message, the character count, and the two follow-ups with the day each
+For a keyword delivery, the three messages above, each in full. Otherwise the
+message, the character count, and the two follow-ups with the day each
 goes out, all run through `/instagram-cleanup`. The user sends every one of them by
 hand, or through their own approved automation for keyword replies only.

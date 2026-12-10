@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/instagram/commands/today/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.6.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.0/instagram/commands/today/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/instagram/SKILL.md` when it is not.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.0/instagram/SKILL.md` when it is not.
 - **Another command's work.** When they ask for something another Instagram command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../instagram/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -92,7 +92,8 @@ already commented on in the last 7 days. Say today's line as it printed it. No p
 
 Ask one thing per message and wait for the answer. Write only what today holds:
 
-- **Today's post:** as `/instagram-reel` or `/instagram-carousel` says, on the plan's hook formula and angle. It
+- **Today's post:** as `/instagram-reel` or `/instagram-carousel` says, on the plan's hook formula and angle, all
+  but their log step: here `done` writes the log line when they say it went, so never append to a log yourself. It
   says only what they told you, in their words: "most of an afternoon" stays "most of an afternoon", never "an
   afternoon", and no detail of their story they did not give ("same kind of client", "from scratch", "so I made a
   template"); a detail the story needs is a question. With no story yet, ask only "What happened? One line is enough."  Keep
@@ -109,7 +110,8 @@ link, text, hook}]` (`title`: the account for a comment, such as "@maria.bakes";
 "#5"), then `python3 "<this command's folder>/today.py" add instagram/today.json`. The helper keeps the day in
 `~/.claude/instagram/today/history.json` itself: never write there by hand, and never name it or `log.md` to them:
 the page is the file you name, and never say the helper saved or recorded anything. Each message that names the
-page carries the files sentence below, even when an earlier message did. It refuses an
+page carries the files sentence below, even when an earlier message did; a later message that needs no
+sentence calls it "the page", with no file name. It refuses an
 item that is empty, still has a `[fill: ...]`, or is a comment without its post's link.
 
 ## 3. The page

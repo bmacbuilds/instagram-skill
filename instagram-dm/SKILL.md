@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/instagram/commands/dm/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.6.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.0/instagram/commands/dm/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/instagram/SKILL.md` when it is not.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.0/instagram/SKILL.md` when it is not.
 - **Another command's work.** When they ask for something another Instagram command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../instagram/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -113,8 +113,22 @@ If there is no trigger, there is no message. Say so.
 
 ## The keyword delivery
 
-The most common DM in this pack and the easiest to ruin. They commented one
-word. They are expecting the thing. So:
+The most common DM in this pack and the easiest to lose. They commented one
+word and they are expecting the thing. It goes in plain text, never a button
+or quick replies, in this order:
+
+```
+Reply YES and I'll send it over.
+```
+
+Message one carries no link and no button. On some accounts Instagram will not
+deliver a message with a button to someone who comments but does not follow,
+and a comment allows one private reply, so a refused first message is lost for
+good. Plain text always lands, and their reply opens the conversation: from
+then on you can message them, and Instagram can tell whether they follow.
+
+When they reply, check whether they follow. If they do, send the thing, with
+the link as text:
 
 ```
 {their name}, here it is: {the thing, or the link}.
@@ -124,15 +138,23 @@ word. They are expecting the thing. So:
 {one question they can answer in four words}
 ```
 
-Send the thing **first**, in message one, with no gate. A keyword post that
-delivers a "before I send it, can I ask what you do?" is a bait and switch and
-it is remembered. The question at the end is what starts the conversation, and
-it is optional for them.
+If they do not follow yet:
+
+```
+Follow me, then reply YES.
+```
+
+Each time they reply, check again: following, send the thing; still not
+following, send that line again. Never anything else in between: a "before I
+send it, can I ask what you do?" is a bait and switch and it is remembered. The
+question at the end of the thing is what starts the conversation, and it is
+optional for them.
 
 Automated keyword replies are a supported feature for professional accounts,
-through Instagram's own tools or an approved partner. Using that is fine.
-Sending unsolicited bulk DMs is not, and it is the fastest route to a
-restricted account.
+through Instagram's own tools or an approved partner. Using that is fine: set
+it up the same way, a plain-text first message, the follow check on their
+reply, the link as text. Sending unsolicited bulk DMs is not, and it is the
+fastest route to a restricted account.
 
 ## The first message to someone warm
 
@@ -178,6 +200,7 @@ Then stop. A third converts nobody and costs the relationship.
 
 ## Output
 
-The message, the character count, and the two follow-ups with the day each
+For a keyword delivery, the three messages above, each in full. Otherwise the
+message, the character count, and the two follow-ups with the day each
 goes out, all run through `/instagram-cleanup`. The user sends every one of them by
 hand, or through their own approved automation for keyword replies only.

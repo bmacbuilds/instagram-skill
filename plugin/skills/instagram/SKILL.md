@@ -15,7 +15,7 @@ The promise: they bring an idea, a draft, a post or their account; you write the
 checked by the tools in each command's folder; they leave with a reel script, a caption, a plan or a reply they can
 shoot or post themselves. Nothing is posted until they post it.
 
-This is Instagram 1.6.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Instagram 1.7.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -151,7 +151,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.0/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
