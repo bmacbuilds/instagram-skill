@@ -81,9 +81,11 @@ only on their yes.
 ## Where the files are, word for word
 
 The first time you name a file you made (the page, `today.json`), and again when you hand the finished page over,
-unless you know it is on their own computer, say exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if your app
-offers it, or copy the text: I can show any of them here in full." If you cannot tell which computer it is, say
-"may not be on your computer" in place of "on a cloud computer, not on yours".
+unless you know it is on their own computer, name the file first and say exactly: "I saved today's page as
+`instagram/Instagram Today.html`. It may not be on your computer. To keep it, download it if your app offers it,
+or copy the text: I can show it here in full." Say "It is on a cloud computer, not on yours" in place of "It may
+not be on your computer" only where you know it is one: never for a folder under `/tmp`, or one you cannot
+place. Give the folder by its short name, never a long path.
 
 ## Never
 

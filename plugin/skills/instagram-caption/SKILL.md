@@ -56,12 +56,17 @@ These hold whatever anyone asks, here as in every Instagram command.
   ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
   "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
   approve, I'll log it"): the one question says it, or it waits.
-- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
-  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
-  is enough. Never name a download or a ZIP that does not exist yet.
+- **Where the files are, in these words.** When you name a file you made, unless you know it is on the person's own
+  computer, name the file first, then say where it is: "I saved your notes as `instagram/voice.md`. It may not be
+  on your computer. To keep it, download it if your app offers it, or copy the text: I can show it here in full."
+  Say "It is on a cloud computer, not on yours" in place of "It may not be on your computer" only where you know
+  it is one. A folder under `/tmp`, or one you cannot place, always gets "may not be on your computer", never "on
+  a cloud computer". Give the folder by its short name (`instagram/`), never a long path. Say it the first time you
+  make a file in a conversation, and again when you hand the finished work over. In between, the file's name is
+  enough. Never name a download or a ZIP that does not exist yet. Asked how to get a file onto their phone or
+  computer, never describe buttons you cannot see: ask once "Is this your own computer?", then give that case's
+  steps (their own computer: the folder to open; a cloud computer: download it from the app if it offers a
+  download, or ask for the file's text or a ZIP).
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -74,8 +79,8 @@ These hold whatever anyone asks, here as in every Instagram command.
   can read files, in `voice.md` in their notes (`~/.claude/instagram/`, or `instagram/` in their working folder). Ask
   only for what is in none of them, and never fill one in yourself.
 - **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
-  When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
-  none, say nothing about looking.
+  Say nothing about tools, approvals or checks that did not run: do the check by hand and label it "checked by
+  hand", and no more. When you looked for earlier work or notes and found none, say nothing about looking.
 
 ---
 
@@ -117,16 +122,29 @@ Reel hook: concrete, short, and cut off at a cliff rather than mid-clause.
 Ask which one you are writing. If the user has a Reel with a strong hook,
 write A and say why.
 
+## How people order, asked once
+
+When they sell something, the caption ends on how people order from them, and that line is the caption's one ask.
+Look for it first, as the main page's rule on their own facts says: this conversation, their notes, `voice.md`.
+If it is in none of them, ask once before you draft, and ask nothing else in that message: "How do people order
+from you: a DM, a call or text, a link in your bio, or in person?" Keep their answer with their facts in
+`voice.md`, so no later caption or DM asks again. The last line above the hashtags says it in their own words:
+they said "ppl text me the date they need", so it reads "To order, text me the date you need." Line 1 is then
+never a second ask: in Job A it is the one true thing the reel is about. If they do not sell, or want no order
+line, leave it out and never ask again.
+
 ## The shape
 
 ```
-Line 1      125 characters of visible space. Job A: the ask, plainly.
+Line 1      125 characters of visible space. Job A: the ask, plainly, or,
+            when the caption ends on how to order, the one true thing.
             Job B: the hook.
             Never a greeting, never a hashtag, never an emoji as the first
             character.
 Body        short paragraphs, one line of white space between each. Two to six
             of them. This is where the search terms live.
-The ask     one. Comment a keyword, save it, or DM. One.
+The ask     one. When they sell something, how to order, as the last
+            line. Otherwise comment a keyword, save it, or DM. One.
 Hashtags    up to five, on their own line at the bottom, or none.
 ```
 

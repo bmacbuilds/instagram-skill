@@ -1,3 +1,13 @@
+# Instagram 1.7.4
+
+- **Your story first.** From a one-line idea, you are asked one question before a reel is written, so the script is yours and not filler.
+- **The script and cards come first.** The checks sit under them.
+- **A shot for every beat.** One short line on what to film.
+- **Your caption ends on how people order from you.** You are asked once, and it is remembered in your notes.
+- **"My Instagram is dead" gets three choices, then work.** No screenshots first.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/instagram-skill
+
 # Instagram 1.7.3
 
 - **Your hook is checked and your reel is timed even where the tools cannot run.** In a chat it counts the words by hand, shows the count, and says it was done by hand.

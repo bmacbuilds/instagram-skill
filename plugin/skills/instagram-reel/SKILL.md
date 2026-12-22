@@ -56,12 +56,17 @@ These hold whatever anyone asks, here as in every Instagram command.
   ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
   "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
   approve, I'll log it"): the one question says it, or it waits.
-- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
-  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
-  is enough. Never name a download or a ZIP that does not exist yet.
+- **Where the files are, in these words.** When you name a file you made, unless you know it is on the person's own
+  computer, name the file first, then say where it is: "I saved your notes as `instagram/voice.md`. It may not be
+  on your computer. To keep it, download it if your app offers it, or copy the text: I can show it here in full."
+  Say "It is on a cloud computer, not on yours" in place of "It may not be on your computer" only where you know
+  it is one. A folder under `/tmp`, or one you cannot place, always gets "may not be on your computer", never "on
+  a cloud computer". Give the folder by its short name (`instagram/`), never a long path. Say it the first time you
+  make a file in a conversation, and again when you hand the finished work over. In between, the file's name is
+  enough. Never name a download or a ZIP that does not exist yet. Asked how to get a file onto their phone or
+  computer, never describe buttons you cannot see: ask once "Is this your own computer?", then give that case's
+  steps (their own computer: the folder to open; a cloud computer: download it from the app if it offers a
+  download, or ask for the file's text or a ZIP).
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -74,8 +79,8 @@ These hold whatever anyone asks, here as in every Instagram command.
   can read files, in `voice.md` in their notes (`~/.claude/instagram/`, or `instagram/` in their working folder). Ask
   only for what is in none of them, and never fill one in yourself.
 - **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
-  When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
-  none, say nothing about looking.
+  Say nothing about tools, approvals or checks that did not run: do the check by hand and label it "checked by
+  hand", and no more. When you looked for earlier work or notes and found none, say nothing about looking.
 
 ---
 
@@ -95,7 +100,9 @@ python3 beats.py script.txt --target 30     # timed beat sheet before you shoot
 **If you cannot run code here** (a chat, or a command that will not run), do the two tools' checks by hand, as "By
 hand, where the tools cannot run" below says: every hook is checked and the script is timed before anything is
 called ready. Each result is labelled "checked by hand, not by the tool", with its counts shown, and never carries
-the tool's 0 to 100 score or its STRONG, OK or WEAK. Never "not scored" and never "not timed". Where `/instagram-cleanup` is
+the tool's 0 to 100 score or its STRONG, OK or WEAK. Shown means every hook's words numbered one by one
+(`I(1) sold(2) 48(3) cups(4)` = 4 words) and each script line's count in a sum: with no numbered words in the
+reply, there is no "REEL READY". Never "not scored" and never "not timed". Where `/instagram-cleanup` is
 not here, swap stock phrases for plain words and em dashes for commas by hand,
 and say you did. Where you cannot keep files, ask them to paste their
 `voice.md` or the words of three of their own reels, and give them what you
@@ -118,12 +125,16 @@ would have written to a file as a block to save.
    example, the on-screen version, what it is for, and how it gets ruined.
    Four of them are in there because they kept turning up in real hooks, not
    because they completed a pattern.
-3. If the idea is thin, do not pad it. Ask for what is missing one question at
-   a time, the one that matters most first: what happened, to whom, or what it
-   cost or returned. One question asks for one thing: "What did it cost you
-   before?", and only after their answer, "Who was it for?" Two asks joined by
-   "and" are two questions. A Reel needs one
-   specific true thing. Get it before writing.
+3. **Count what you would have to add, before you write a hook.** A reel needs at least six beats to reach 15
+   seconds: the hook, four more, and the closing ask. One thing they told you fills one beat, and the same thing
+   said twice still fills one. The closing ask is yours to write. Count the other beats you would have to fill
+   with a line of your own: one that explains, describes or claims what they did not say. More than one, and the
+   idea is thin: write no hook, no script and no file yet. Send one question that gets their story, about the
+   moment they named or one time it happened, and nothing else in that message. For "a reel about frozen
+   pipes": "What happened at the last frozen pipe you fixed? Tell it like you would to a friend." It asks one
+   thing: two asks joined by "and" are two questions. Then write from their answer. Where it still falls
+   short, write the shorter reel from their lines, never filler. A Reel needs one specific true thing. Get it
+   before writing.
 4. If `~/.claude/instagram/swipe.md` exists, read it. `/instagram-viral` writes that
    file, and it is the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
@@ -163,8 +174,8 @@ how many there were, what scored before): the printed ranking says it. A positio
 paragraph) is never given. Give the winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
 not have the hook yet and no amount of editing fixes that.
 
-By hand, check all three as "By hand, where the tools cannot run" says, show each check under its hook, and write the
-script only on a hook that is through the gate there.
+By hand, check all three as "By hand, where the tools cannot run" says, and write the script only on a hook that is
+through the gate there. Each check is shown under its hook, below the script, its cards and its shots.
 
 **3. Write the script** on the winning hook. Plain spoken language, the way the
 user actually talks. Contractions. Short lines. No sentence they would have to
@@ -191,7 +202,7 @@ minutes was the next proposal).
 
 **6. Print the block.** The script in a fenced block, the on-screen text as a
 separate list with timings from `beats.py`'s last run on this script (a changed line means a new run, and every
-card's time is taken from it again), and then:
+card's time is taken from it again), a shot for every beat as "A shot for every beat" below says, and then:
 
 ```
 REEL READY
@@ -228,9 +239,10 @@ The `cleanup:` line is the last cleanup run's own report, on the script exactly 
 stock phrase or a sentence shape, fix it and run it again, or say what it still finds; never "0 left" over a run that
 found some. When you say what a beat does ("the loop echoes the hook"), quote the beat.
 
-The message that shows a script holds only these, in this order: the hooks (first draft only; by hand, each with
-its check), the script (by hand, its beat count under it), the on-screen list, the block, the list of your own lines,
-the files line where the main page's rule calls for it (its words, exactly), and its one ask. Nothing else: no
+The message that shows a script holds only these, in this order: the script (by hand, its beat count under it),
+the on-screen list, the shots, the hooks (first draft only; by hand, each with its check), the block, the list of
+your own lines, the files line where the main page's rule calls for it (its words, exactly), and its one ask. The
+script is the first thing they read: no line comes before it. Nothing else: no
 caption (it is the next step, under the caption command's own rules), no cover idea, no extra you would like ("send
 me a few reels whenever you like"), no note on what would help, and no sentence about a tool that did not run. One
 ask is one thing: two joined by "and" are two.
@@ -296,9 +308,21 @@ A line you change is counted again, and so is the total.
 
 **The shape of the reply, by hand.** The message that shows a script is these parts, in this order, filled in with
 this reel's own lines and counts. No sentence comes before the first part and nothing comes after the last: no style
-note, no advice on filming or music, no word about tools or installing.
+note, no advice on music, lenses or light, no word about tools or installing.
 
 ```
+(the script on the hook that won, one line a beat, in a block of its own with no heading over it)
+
+Beats by hand, not by the tool: 8 + 10 + 7 + 9 = 34 words, about 12.4s at 165 words a minute
+
+ON SCREEN
+0.0s   $18,000 MISTAKE
+2.9s   (each next card, at the sum of the beats before it)
+
+FILM, one shot a beat
+1. the contract on your desk, a finger on the clause
+2. (each next beat: what the camera is on)
+
 HOOKS, checked by hand, not by the tool
 
 A. #1 Cost Confession: "$18,000 is what one missing clause cost me."
@@ -306,15 +330,6 @@ A. #1 Cost Confession: "$18,000 is what one missing clause cost me."
    $18,000(1) is(2) what(3) one(4) missing(5) clause(6) cost(7) me(8) = 8 words, about 2.9s
    5 of 5: length 8 words, concrete "$18,000", stakes "cost", front "$18,000" at word 1, viewer "me"
 B. and C. in the same four lines. A failed check says what is missing: 3 of 5: no stakes word, nobody in the line
-
-SCRIPT, on hook A
-(one line a beat)
-
-Beats by hand, not by the tool: 8 + 10 + 7 + 9 = 34 words, about 12.4s at 165 words a minute
-
-ON SCREEN
-0.0s   $18,000 MISTAKE
-2.9s   (each next card, at the sum of the beats before it)
 
 REEL READY
 hook:       #1 Cost Confession, 5 of 5 by hand, not by the tool
@@ -329,8 +344,9 @@ Reply "yes" to log it, or tell me what to change.
 ```
 
 A later draft (after "shorter", or a fact they corrected) is the same shape without the hooks, unless the hook
-changed: then that hook and its check come first. The files line, where the main page's rule calls for it, goes just
-above the last line. While a blank is still to fill, the last line is that one question instead.
+changed: then that hook and its check are in their place, under the shots. The files line, where the main page's
+rule calls for it, goes just above the last line. While a blank is still to fill, the last line is that one
+question instead.
 
 ## On-screen text is a separate script
 
@@ -346,6 +362,17 @@ Write it separately, every time. It is read before it is heard.
 - **Never put the hook where the caption sits.** That is the bottom of the
   frame and it is covered.
 - **Burn in captions for the body.** Most people watch muted first.
+
+## A shot for every beat
+
+Under the on-screen list, one short line a beat on what to film, numbered like the script's lines, headed
+`FILM, one shot a beat`: "1. the newspaper in your hand, close up".
+
+- **Only what they have.** A shot is a thing they told you about (the piece, the place, their hands at work) or
+  them talking to the camera. Never a customer's face or reaction, and never a moment staged to look as if it
+  is happening now.
+- **A moment that is over** gets "a photo of it works", once, on the first such line.
+- **A new frame every beat,** in eight words or fewer. No advice on music, lenses or light.
 
 ## Rules that make the difference
 

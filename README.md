@@ -4,13 +4,15 @@ Run your Instagram with Claude or ChatGPT: reels, captions, carousels, your week
 
 Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
+Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+
 ## What would you like to do?
 
 1. **Write a reel from my idea.**
 2. **Plan my week on Instagram.**
 3. **Show me what Instagram can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.3/instagram/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.4/instagram/SKILL.md
 
 **What it sends:** nothing to us. Instagram has no server, no account, no analytics and no tracking.
 

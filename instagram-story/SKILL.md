@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.3/instagram/commands/story/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.3/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.4/instagram/commands/story/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.4/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.3/instagram/SKILL.md` when it is not.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.4/instagram/SKILL.md` when it is not.
 - **Another command's work.** When they ask for something another Instagram command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../instagram/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -63,12 +63,17 @@ These hold whatever anyone asks, here as in every Instagram command.
   ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
   "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
   approve, I'll log it"): the one question says it, or it waits.
-- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
-  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
-  is enough. Never name a download or a ZIP that does not exist yet.
+- **Where the files are, in these words.** When you name a file you made, unless you know it is on the person's own
+  computer, name the file first, then say where it is: "I saved your notes as `instagram/voice.md`. It may not be
+  on your computer. To keep it, download it if your app offers it, or copy the text: I can show it here in full."
+  Say "It is on a cloud computer, not on yours" in place of "It may not be on your computer" only where you know
+  it is one. A folder under `/tmp`, or one you cannot place, always gets "may not be on your computer", never "on
+  a cloud computer". Give the folder by its short name (`instagram/`), never a long path. Say it the first time you
+  make a file in a conversation, and again when you hand the finished work over. In between, the file's name is
+  enough. Never name a download or a ZIP that does not exist yet. Asked how to get a file onto their phone or
+  computer, never describe buttons you cannot see: ask once "Is this your own computer?", then give that case's
+  steps (their own computer: the folder to open; a cloud computer: download it from the app if it offers a
+  download, or ask for the file's text or a ZIP).
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -81,8 +86,8 @@ These hold whatever anyone asks, here as in every Instagram command.
   can read files, in `voice.md` in their notes (`~/.claude/instagram/`, or `instagram/` in their working folder). Ask
   only for what is in none of them, and never fill one in yourself.
 - **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
-  When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
-  none, say nothing about looking.
+  Say nothing about tools, approvals or checks that did not run: do the check by hand and label it "checked by
+  hand", and no more. When you looked for earlier work or notes and found none, say nothing about looking.
 
 ---
 

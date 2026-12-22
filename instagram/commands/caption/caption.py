@@ -53,6 +53,11 @@ ASKS = [
     (re.compile(r"(?i)\btell me\b|\bwhat would you\b|\bwhich one\b"), "answer a question"),
 ]
 
+# How to order is an ask too: "To order, text me the date you need." It counts only when no other ask was found, so
+# "To order, DM me" stays one ask and not two.
+ORDER_RE = re.compile(r"(?i)\bto (?:order|book|buy)\b[^.!?\n]{0,24}[,:]|(?:^|[.!?]\s+)(?:order|book) (?:yours|one|now|by|at|on|through|in)\b"
+                      r"|(?:^|[.!?,]\s+)(?:call|text|email|visit) (?:me|us|\(?\d)|(?:^|[.!?,]\s+)come (?:by|in)\b")
+
 FILLER_TAGS = {"#viral", "#fyp", "#explore", "#explorepage", "#foryou", "#foryoupage",
                "#trending", "#instagood", "#love", "#follow", "#like4like", "#reels",
                "#reelsinstagram", "#viralreels", "#instadaily"}
@@ -89,6 +94,8 @@ def analyse(text, cut=TRUNCATE, keywords=None):
     window = visible_window(stripped, cut)
     truncated = chars > cut
     asks = [name for pattern, name in ASKS if pattern.search(stripped)]
+    if not asks and ORDER_RE.search(stripped):
+        asks = ["how to order"]
     filler = [t for t in tags if t.lower() in FILLER_TAGS]
     keywords = [k.strip() for k in (keywords or []) if k.strip()]
 

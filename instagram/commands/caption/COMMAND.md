@@ -45,16 +45,29 @@ Reel hook: concrete, short, and cut off at a cliff rather than mid-clause.
 Ask which one you are writing. If the user has a Reel with a strong hook,
 write A and say why.
 
+## How people order, asked once
+
+When they sell something, the caption ends on how people order from them, and that line is the caption's one ask.
+Look for it first, as the main page's rule on their own facts says: this conversation, their notes, `voice.md`.
+If it is in none of them, ask once before you draft, and ask nothing else in that message: "How do people order
+from you: a DM, a call or text, a link in your bio, or in person?" Keep their answer with their facts in
+`voice.md`, so no later caption or DM asks again. The last line above the hashtags says it in their own words:
+they said "ppl text me the date they need", so it reads "To order, text me the date you need." Line 1 is then
+never a second ask: in Job A it is the one true thing the reel is about. If they do not sell, or want no order
+line, leave it out and never ask again.
+
 ## The shape
 
 ```
-Line 1      125 characters of visible space. Job A: the ask, plainly.
+Line 1      125 characters of visible space. Job A: the ask, plainly, or,
+            when the caption ends on how to order, the one true thing.
             Job B: the hook.
             Never a greeting, never a hashtag, never an emoji as the first
             character.
 Body        short paragraphs, one line of white space between each. Two to six
             of them. This is where the search terms live.
-The ask     one. Comment a keyword, save it, or DM. One.
+The ask     one. When they sell something, how to order, as the last
+            line. Otherwise comment a keyword, save it, or DM. One.
 Hashtags    up to five, on their own line at the bottom, or none.
 ```
 
