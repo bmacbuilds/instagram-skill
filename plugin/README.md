@@ -6,6 +6,6 @@ Fourteen commands that run your Instagram account with you: today's round on one
 
 Its skills are in `skills/`. How else to use it, on a phone or a computer: https://github.com/bmacbuilds/instagram-skill
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
 Free and open source under the MIT license, by Brian MacDonald.
