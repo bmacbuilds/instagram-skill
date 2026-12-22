@@ -16,9 +16,14 @@ python3 caption.py caption.txt
 python3 caption.py caption.txt --keywords "client proposals,agency pricing"
 ```
 
-**If you cannot run code here,** count the first 125 characters by hand, show
-them as the feed would, and say the count is by hand. Never show a check result
-the tool did not produce.
+**If you cannot run code here,** do the tool's checks by hand: count the first 125 characters, show them as the
+feed would, and say the count is by hand. Then its eight checks: 2,200 characters or fewer; the first line is not
+blank, a hashtag or a mention; a figure or a name in the first 125 characters; five hashtags or fewer, none of them
+generic (`#viral`, `#fyp`, `#explore`, `#reels`, `#love`); no hashtag in the first 125 characters; no link; exactly
+one ask; no more than 4 emoji in any 100 characters. With search terms from them, a ninth: each term is in the
+caption. Fix what fails, then name any check that still fails. The caption is in the reply: write no file for a
+tool that will not run. The receipt's last line reads
+`linter:     by hand, 8 of 8 checks, not by the tool`, never the tool's READY, REVIEW or FIX.
 
 It prints the caption the way the feed prints it: the first 125 characters in a
 box, everything else behind the tap. Read that box before you read anything

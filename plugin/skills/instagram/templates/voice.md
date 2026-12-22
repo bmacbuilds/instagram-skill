@@ -21,6 +21,10 @@ the words out loud. A line you would never say is not a draft, it is a retake.
 - **Who I am talking to:** (be specific: "photographers charging under $2,000",
   not "creatives")
 - **What I sell:**
+- **What each thing costs:**
+- **How people order:** (DM, a link, a form, in person)
+- **Where I am:**
+- **Notice I need:**
 
 ## What I sound like
 

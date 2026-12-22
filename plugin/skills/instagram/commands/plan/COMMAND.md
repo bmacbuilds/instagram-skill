@@ -19,7 +19,11 @@ The swipe file is the user's own evidence from `/instagram-viral` about which fo
 are landing in their niche right now, and it outranks anything in this file.
 The log stops the plan repeating a theme from the last fortnight.
 
-If they do not exist, ask for four things and write them down:
+If they do not exist, you need four things, and you write them down. Ask only for the ones they have not already
+said, one a message, with nothing before the question: no themes, goals or advice of your own. With the first and
+the third you can plan. A theme or an account they have not given is a `{{to pick}}` in the plan: never a question
+that holds the plan up, and never one you make up (no invented account, and no kind of account, such as "local food
+bloggers", standing in for one).
 
 1. What the user sells, and to whom.
 2. The three or four themes they want to be known for.
@@ -80,6 +84,9 @@ Hand the list to `/instagram-comment`.
 
 ## Output
 
+Your reply is this block, filled in for their week, in one code block, in this shape. Nothing comes before it: no
+heading, no sentence about the plan, no pillars, goals, positioning or advice.
+
 ```
 WEEK OF SEP 15
 
@@ -99,6 +106,19 @@ ENGAGE  (5 reach / 3 peers / 2 buyers)
 Say "write Tuesday" and I will draft it.
 ```
 
+Each post is one line: the day with its date, the hour, the format, the type, the hook formula, and the angle in a
+few words from what they told you. An angle is not a hook: write no hook line, script, slide text, caption, call to
+action or shot list here. Each is written when they ask for that day. Look at the dates: a holiday in the week is
+named on its day, and that day has no post unless they asked for one.
+
+After the block come at most two lines: an assumption you made (the hour), and where the plan is kept. No notes
+about them, no table and no second question: the block's last line is the one ask.
+
+Before you send it, read your reply back. Its first line is `WEEK OF` and the date, inside the code block. It has no
+heading, no table, no themes or goals of yours, and no section for stories or engagement outside the block: if it
+has one, take it out.
+
 Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
-it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
-it.
+it. Where that folder cannot be written, it is `instagram/plan.md` in their working folder; where you cannot write
+files, the block in your reply is the plan, and you say so in one line. Nothing is scheduled or posted anywhere.
+This is a plan and the user runs it.

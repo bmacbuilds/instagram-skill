@@ -45,9 +45,9 @@ Write the items as `instagram/today.json` in their working folder, `[{kind: "pos
 link, text, hook}]` (`title`: the account for a comment, such as "@maria.bakes"; `hook`: the formula number, such as
 "#5"), then `python3 "<this command's folder>/today.py" add instagram/today.json`. The helper keeps the day in
 `~/.claude/instagram/today/history.json` itself: never write there by hand, and never name it or `log.md` to them:
-the page is the file you name, and never say the helper saved or recorded anything. Each message that names the
-page carries the files sentence below, even when an earlier message did; a later message that needs no
-sentence calls it "the page", with no file name. It refuses an
+the page is the file you name, and never say the helper saved or recorded anything. The first message that names the
+page carries the files sentence below, and so does the one that hands the finished page over; any other message
+calls it "the page", with no file name. It refuses an
 item that is empty, still has a `[fill: ...]`, or is a comment without its post's link.
 
 ## 3. The page
@@ -80,8 +80,8 @@ only on their yes.
 
 ## Where the files are, word for word
 
-Each time you name a file you made (the page, `today.json`), unless you know it is on their own computer, say
-exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if your app
+The first time you name a file you made (the page, `today.json`), and again when you hand the finished page over,
+unless you know it is on their own computer, say exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if your app
 offers it, or copy the text: I can show any of them here in full." If you cannot tell which computer it is, say
 "may not be on your computer" in place of "on a cloud computer, not on yours".
 

@@ -21,10 +21,10 @@ python3 hookscore.py --hook "one line"      # score a single one
 python3 beats.py script.txt --target 30     # timed beat sheet before you shoot
 ```
 
-**If you cannot run code here** (a chat with no tools), say so once. Show the
-hooks unscored and the script untimed, never a score, a length or a count a tool
-did not produce, and offer the person the commands above to run themselves. In
-the block at step 6, those lines read "not run". Where `/instagram-cleanup` is
+**If you cannot run code here** (a chat, or a command that will not run), do the two tools' checks by hand, as "By
+hand, where the tools cannot run" below says: every hook is checked and the script is timed before anything is
+called ready. Each result is labelled "checked by hand, not by the tool", with its counts shown, and never carries
+the tool's 0 to 100 score or its STRONG, OK or WEAK. Never "not scored" and never "not timed". Where `/instagram-cleanup` is
 not here, swap stock phrases for plain words and em dashes for commas by hand,
 and say you did. Where you cannot keep files, ask them to paste their
 `voice.md` or the words of three of their own reels, and give them what you
@@ -92,6 +92,9 @@ how many there were, what scored before): the printed ranking says it. A positio
 paragraph) is never given. Give the winner's reason from the score's report, never a length or a comparison nobody counted. If the top one is under 50, you do
 not have the hook yet and no amount of editing fixes that.
 
+By hand, check all three as "By hand, where the tools cannot run" says, show each check under its hook, and write the
+script only on a hook that is through the gate there.
+
 **3. Write the script** on the winning hook. Plain spoken language, the way the
 user actually talks. Contractions. Short lines. No sentence they would have to
 rehearse.
@@ -101,6 +104,9 @@ a hook past 3 seconds, any beat over 4 seconds, a run of beats with nothing
 concrete in them, no loop. Re-run until it is clean. If you cut the hook to fit,
 score the new line again (`hookscore.py --hook "<the new line>"`) before you keep
 it: a cut can take out the very number or stake that made it score.
+
+By hand, count the beats as "By hand, where the tools cannot run" says and fix the same flags. A hook you cut is
+checked again before you keep it.
 
 **5. Clean it up.** Run the script through `/instagram-cleanup` before showing it. A
 written-sounding line is obvious the moment someone says it out loud.
@@ -132,13 +138,17 @@ me your real rate" or "tell me if a line doesn't sound like you" beside it, and 
 and leave the log line out; it comes once the script is whole. The header line is exactly "REEL READY", with
 nothing after it.
 
-With no tool to time it, the length line reads `length:     not timed (no tool here)` and nothing more: no estimate,
-no "likely under 30s". The same for a hook score.
+By hand, three of the block's lines are this reel's own counts, from the checks and the beat count above it:
+`hook:       #1 Cost Confession, 5 of 5 by hand, not by the tool`,
+`length:     about 12.4s: 34 words across 4 beats at 165 wpm, by hand` and
+`cleanup:    by hand, 2 stock phrases swapped`. Never "not scored", "not timed" or "no tool here", and never a guess
+("likely under 30s"). While the hook is not through its gate or a beat is still flagged, there is no block and no
+"REEL READY": fix it first.
 
 Every number in that block is this reel's own: the hook score and the length from the tools, and the cards
 counted one by one from your on-screen list (the 6 above is only the example's). No other heading carries a count,
 no card carries a word count, and no sentence counts their words ("six words or fewer") or compares versions' scores
-("earlier versions scored lower").
+("earlier versions scored lower"). By hand, the counts sit in the hook checks and the beat count, and nowhere else.
 
 That line is the only thing the message asks. If you still need something from them (a `{{blank}}`, their past
 posts), ask for that alone instead, and offer the log once it is answered.
@@ -147,14 +157,109 @@ The `cleanup:` line is the last cleanup run's own report, on the script exactly 
 stock phrase or a sentence shape, fix it and run it again, or say what it still finds; never "0 left" over a run that
 found some. When you say what a beat does ("the loop echoes the hook"), quote the beat.
 
-The message that shows a script holds only these, in this order: the hooks (first draft only), the script, the
-on-screen list, the block, the list of your own lines, the files line when the message names a file you made (the
-main page's words, exactly), and its one ask. Nothing else: no extra you would like ("send me a few reels whenever
-you like"), no note on what would help. One ask is one thing: two joined by "and" are two.
+The message that shows a script holds only these, in this order: the hooks (first draft only; by hand, each with
+its check), the script (by hand, its beat count under it), the on-screen list, the block, the list of your own lines,
+the files line where the main page's rule calls for it (its words, exactly), and its one ask. Nothing else: no
+caption (it is the next step, under the caption command's own rules), no cover idea, no extra you would like ("send
+me a few reels whenever you like"), no note on what would help, and no sentence about a tool that did not run. One
+ask is one thing: two joined by "and" are two.
 
 **7. Never publish.** This skill produces a script. The user shoots it and
 posts it. On "yes", append to `~/.claude/instagram/log.md` with the date, the
 hook formula used and the first line, so `/instagram-audit` has a history later.
+Where that folder cannot be written, the log is `instagram/log.md` in their working folder. Say "logged" only when
+the line is in a file. Where you cannot write files, give them their notes block with this line in it, as "Their
+notes" on Instagram's main page says, and say that nothing is saved here.
+
+## By hand, where the tools cannot run
+
+These are the two tools' own checks, in words. Do them on every hook and on the script before you show either. Count
+in the reply, where the person can see it, and label each result "checked by hand, not by the tool". By hand the
+result is how many of the five checks pass: never the tool's 0 to 100 score, and never its STRONG, OK or WEAK. The
+hooks, the script and the counts are in the reply: write no file for a tool that will not run.
+
+**The hook: five checks on the spoken line.** Count its words one by one: a figure ("48", "$18,000") is one word,
+and so is "don't".
+
+1. **Length.** Passes at 5 to 8 words, which is 3 seconds at 165 words a minute. Seconds are words ÷ 2.75: 5 words
+   1.8s, 6 2.2s, 7 2.5s, 8 2.9s, 9 3.3s, 10 3.6s, 11 4.0s, 12 4.4s. At a rate they gave, the most is the rate ÷ 20,
+   rounded down, and seconds are words × 60 ÷ the rate.
+2. **Concrete.** Passes with at least one figure, price or name: digits, a number in words ("two", "twenty",
+   "half", "a dozen"; "one" and "first" do not count), a money word ("bucks", "dollars", "grand", "percent"), or a
+   capitalised name that is not the first word.
+3. **Stakes.** Passes with at least one word that puts something on the line, in any of its forms: stop, never,
+   wrong, mistake, lost, cost, broke, failed, nobody, no, not, don't, didn't, can't, won't, quit, fired, deleted,
+   killed, replaced, cut, beat, free, paid, charged, hired, saved, first, banned, illegal, worst, hate, wasted, scam,
+   lie, truth, secret, hidden, stolen, before, until, instead, but, except, unless, problem, risk, danger, warning,
+   regret, wish, should, still, already, only, without, versus, actually. A price written with its sign ("$6")
+   counts too.
+4. **Front.** Passes when the first concrete or stakes word is among the first 4 words, and the line does not open
+   on a word that says nothing: so, ok, hey, hi, hello, guys, yo, alright, welcome, today, basically, honestly, look,
+   listen, um, just, let's, "I want", "one of", "have you", "did you", "do you", "are you", "in this", "the thing",
+   "a lot", "there is", "this is", "it is", "as a", "when it", "you know".
+5. **Viewer.** Passes when the line says "you" or "your", opens on a command (stop, steal, copy, delete, try, watch,
+   read, save, use, build, make, write, send, take, start, quit, never, always, don't, do, put, run, check), or says
+   "I", "my", "me", "we" or "our". A line with nobody in it fails.
+
+A hook fails outright, whatever else it passes, when it opens with "stop scrolling" or a greeting, says "in this
+video", "in today's reel" or "I'll show you how", or holds a hashtag or an emoji.
+
+Under every hook, the words are numbered and each of the five checks is named with what it found, as the shape
+below has it. "Passes 4 of 5" with no count is not a check.
+
+**The gate.** A hook is ready to shoot when it passes Length and at least 3 of the other 4, and nothing fails it
+outright. Take the one of your three that passes the most. If none is ready, rewrite the nearest one from the same
+facts to fix the checks it failed, and show the new line with its own check: up to two rewrites. If it still is not
+ready, say which check it fails and ask for the one fact that would fix it; that message has no "REEL READY".
+
+**The script: time each beat.** One line is one beat. Count each line's words, and turn words into seconds the same
+way. Fix these before you show the script, as `beats.py` would flag them:
+
+- the first beat is over 3 seconds (more than 8 words at 165);
+- any beat is over 4 seconds (more than 11 words at 165): split the line;
+- three beats in a row hold no figure, price or name;
+- no loop: the last line shares no word with the first, small words aside ("the", "a", "and", "I", "you", "my");
+- the total is more than a tenth away from the length they asked for.
+
+A line you change is counted again, and so is the total.
+
+**The shape of the reply, by hand.** The message that shows a script is these parts, in this order, filled in with
+this reel's own lines and counts. No sentence comes before the first part and nothing comes after the last: no style
+note, no advice on filming or music, no word about tools or installing.
+
+```
+HOOKS, checked by hand, not by the tool
+
+A. #1 Cost Confession: "$18,000 is what one missing clause cost me."
+   On screen: $18,000 MISTAKE
+   $18,000(1) is(2) what(3) one(4) missing(5) clause(6) cost(7) me(8) = 8 words, about 2.9s
+   5 of 5: length 8 words, concrete "$18,000", stakes "cost", front "$18,000" at word 1, viewer "me"
+B. and C. in the same four lines. A failed check says what is missing: 3 of 5: no stakes word, nobody in the line
+
+SCRIPT, on hook A
+(one line a beat)
+
+Beats by hand, not by the tool: 8 + 10 + 7 + 9 = 34 words, about 12.4s at 165 words a minute
+
+ON SCREEN
+0.0s   $18,000 MISTAKE
+2.9s   (each next card, at the sum of the beats before it)
+
+REEL READY
+hook:       #1 Cost Confession, 5 of 5 by hand, not by the tool
+length:     about 12.4s: 34 words across 4 beats at 165 wpm, by hand
+on-screen:  4 cards
+cleanup:    by hand, 2 stock phrases swapped
+caption:    say "caption" and it is next
+
+Lines I added that you did not say: (each one, or "none")
+
+Reply "yes" to log it, or tell me what to change.
+```
+
+A later draft (after "shorter", or a fact they corrected) is the same shape without the hooks, unless the hook
+changed: then that hook and its check come first. The files line, where the main page's rule calls for it, goes just
+above the last line. While a blank is still to fill, the last line is that one question instead.
 
 ## On-screen text is a separate script
 

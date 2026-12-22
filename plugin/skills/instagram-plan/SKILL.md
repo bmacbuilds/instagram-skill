@@ -56,13 +56,26 @@ These hold whatever anyone asks, here as in every Instagram command.
   ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
   "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
   approve, I'll log it"): the one question says it, or it waits.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
+  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
+  is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
+- **Their own facts are asked for once.** Before you ask for a fact about their business (what they sell, a price, how
+  people order, where they are, the notice they need), look in this conversation, in notes they pasted, and, where you
+  can read files, in `voice.md` in their notes (`~/.claude/instagram/`, or `instagram/` in their working folder). Ask
+  only for what is in none of them, and never fill one in yourself.
+- **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
+  When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
+  none, say nothing about looking.
 
 ---
 
@@ -78,7 +91,11 @@ The swipe file is the user's own evidence from `/instagram-viral` about which fo
 are landing in their niche right now, and it outranks anything in this file.
 The log stops the plan repeating a theme from the last fortnight.
 
-If they do not exist, ask for four things and write them down:
+If they do not exist, you need four things, and you write them down. Ask only for the ones they have not already
+said, one a message, with nothing before the question: no themes, goals or advice of your own. With the first and
+the third you can plan. A theme or an account they have not given is a `{{to pick}}` in the plan: never a question
+that holds the plan up, and never one you make up (no invented account, and no kind of account, such as "local food
+bloggers", standing in for one).
 
 1. What the user sells, and to whom.
 2. The three or four themes they want to be known for.
@@ -139,6 +156,9 @@ Hand the list to `/instagram-comment`.
 
 ## Output
 
+Your reply is this block, filled in for their week, in one code block, in this shape. Nothing comes before it: no
+heading, no sentence about the plan, no pillars, goals, positioning or advice.
+
 ```
 WEEK OF SEP 15
 
@@ -158,9 +178,22 @@ ENGAGE  (5 reach / 3 peers / 2 buyers)
 Say "write Tuesday" and I will draft it.
 ```
 
+Each post is one line: the day with its date, the hour, the format, the type, the hook formula, and the angle in a
+few words from what they told you. An angle is not a hook: write no hook line, script, slide text, caption, call to
+action or shot list here. Each is written when they ask for that day. Look at the dates: a holiday in the week is
+named on its day, and that day has no post unless they asked for one.
+
+After the block come at most two lines: an assumption you made (the hour), and where the plan is kept. No notes
+about them, no table and no second question: the block's last line is the one ask.
+
+Before you send it, read your reply back. Its first line is `WEEK OF` and the date, inside the code block. It has no
+heading, no table, no themes or goals of yours, and no section for stories or engagement outside the block: if it
+has one, take it out.
+
 Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
-it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
-it.
+it. Where that folder cannot be written, it is `instagram/plan.md` in their working folder; where you cannot write
+files, the block in your reply is the plan, and you say so in one line. Nothing is scheduled or posted anywhere.
+This is a plan and the user runs it.
 
 <!-- Ownbox Moments: written into every skill by Skill Lab's Kit (kit/ownbox_moments.py). Change it there. -->
 

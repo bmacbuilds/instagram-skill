@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.2/instagram/commands/caption/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.2/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.3/instagram/commands/caption/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/instagram-skill/v1.7.3/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Instagram's main skill, whose page is
   `${CLAUDE_SKILL_DIR}/../instagram/SKILL.md` when it is installed and
-  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.2/instagram/SKILL.md` when it is not.
+  `https://github.com/bmacbuilds/instagram-skill/blob/v1.7.3/instagram/SKILL.md` when it is not.
 - **Another command's work.** When they ask for something another Instagram command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../instagram/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -63,13 +63,26 @@ These hold whatever anyone asks, here as in every Instagram command.
   ask too: it waits for a later message. A message that ends a reel asks one thing. No sentence that begins with
   "If" offers or asks anything ("If you want a few, I'll add them", "If any line runs long, tell me", "If you
   approve, I'll log it"): the one question says it, or it waits.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
+  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
+  is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
+- **Their own facts are asked for once.** Before you ask for a fact about their business (what they sell, a price, how
+  people order, where they are, the notice they need), look in this conversation, in notes they pasted, and, where you
+  can read files, in `voice.md` in their notes (`~/.claude/instagram/`, or `instagram/` in their working folder). Ask
+  only for what is in none of them, and never fill one in yourself.
+- **Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
+  When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
+  none, say nothing about looking.
 
 ---
 
@@ -82,9 +95,14 @@ python3 caption.py caption.txt
 python3 caption.py caption.txt --keywords "client proposals,agency pricing"
 ```
 
-**If you cannot run code here,** count the first 125 characters by hand, show
-them as the feed would, and say the count is by hand. Never show a check result
-the tool did not produce.
+**If you cannot run code here,** do the tool's checks by hand: count the first 125 characters, show them as the
+feed would, and say the count is by hand. Then its eight checks: 2,200 characters or fewer; the first line is not
+blank, a hashtag or a mention; a figure or a name in the first 125 characters; five hashtags or fewer, none of them
+generic (`#viral`, `#fyp`, `#explore`, `#reels`, `#love`); no hashtag in the first 125 characters; no link; exactly
+one ask; no more than 4 emoji in any 100 characters. With search terms from them, a ninth: each term is in the
+caption. Fix what fails, then name any check that still fails. The caption is in the reply: write no file for a
+tool that will not run. The receipt's last line reads
+`linter:     by hand, 8 of 8 checks, not by the tool`, never the tool's READY, REVIEW or FIX.
 
 It prints the caption the way the feed prints it: the first 125 characters in a
 box, everything else behind the tap. Read that box before you read anything
