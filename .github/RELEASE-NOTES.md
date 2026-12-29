@@ -1,3 +1,10 @@
+# Instagram 1.8.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/instagram-skill
+
 # Instagram 1.7.4
 
 - **Your story first.** From a one-line idea, you are asked one question before a reel is written, so the script is yours and not filler.
