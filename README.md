@@ -1,6 +1,6 @@
-# Instagram skill for Claude and ChatGPT
+# Instagram Skill for Claude and ChatGPT
 
-Write Instagram reels, captions, carousels and stories with Claude or ChatGPT. This free skill also plans your week, finds the reels working in your niche, scores your profile, and drafts your replies and DMs. It writes, you post.
+Write Instagram reels, captions, carousels and stories with Claude or ChatGPT. These 14 free Instagram skills also plan your week, find the reels working in your niche, score your profile, and draft your replies and DMs. It writes, you post.
 
 **To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/instagram-skill
 
@@ -23,7 +23,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
 
-Instagram is one skill, `/instagram`, and each of its 14 commands also works on its own: type the command, or say the words. In a chat with Instagram, say "help" to see this list.
+Instagram has 14 Instagram skills for Claude and ChatGPT. Type the command, or say the words. In a chat with Instagram, say "help" to see this list.
 
 | Command | Or say |
 |---|---|
