@@ -1,8 +1,8 @@
-# Instagram
+# Instagram skill for Claude and ChatGPT
 
-Run your Instagram with Claude or ChatGPT: reels, captions, carousels, your week, replies and DMs. It writes, you post.
+Write Instagram reels, captions, carousels and stories with Claude or ChatGPT. This free skill also plans your week, finds the reels working in your niche, scores your profile, and drafts your replies and DMs. It writes, you post.
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+**To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/instagram-skill
 
 Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
@@ -17,6 +17,8 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 **What it sends:** nothing to us. Instagram has no server, no account, no analytics and no tracking.
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
+
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
@@ -39,3 +41,13 @@ Instagram is one skill, `/instagram`, and each of its 14 commands also works on 
 | `/instagram-dm` | Write the DM to send |
 | `/instagram-repurpose` | Turn my video or post into a week of reels |
 | `/instagram-audit` | Tell me what worked in my posts |
+
+## Questions people ask
+
+**Can Claude or ChatGPT write my Instagram reels?** Yes. Give this skill an idea and it writes the hook, what you say and what to film. You film it and post it.
+
+**Does it post to Instagram for me?** No. It writes each reel, caption, reply and DM, and you post it yourself.
+
+**Is it free?** Yes, it is free and open source. You use your own Claude or ChatGPT.
+
+**Do I have to install anything?** No. Paste the link above to start. To have `/instagram` ready in Claude Code, [install it](MORE.md#install-update-and-remove).
